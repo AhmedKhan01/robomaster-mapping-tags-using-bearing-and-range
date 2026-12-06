@@ -1,0 +1,3 @@
+run,samples,range_bias_m,sigma_r_m,used_in_trials
+range01,225,0.1507111111111109,0.13471111111111134,False
+range_video01,225,0.2581999999999998,0.04580000000000001,True

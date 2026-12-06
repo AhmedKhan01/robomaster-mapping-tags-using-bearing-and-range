@@ -1,0 +1,57 @@
+{
+  "trials": 5,
+  "frames_per_trial": 400,
+  "bearing_updates_per_trial": 800,
+  "results_reproduced": true,
+  "state_absolute_tolerance_m": 1e-10,
+  "covariance_absolute_tolerance_m2": 1e-12,
+  "calibration_identical_across_trials": true,
+  "camera_npz_sha256": "407854d4ff5c34ed51487c6708afa23b9b6da2fad5abe8b42f07d878026171ad",
+  "bearing_calibration_reproduced": true,
+  "range_calibrations_reproduced": true,
+  "travel_rms_reproduced": true,
+  "pairwise_truth_used_by_estimator": false,
+  "missing_upload_items": [
+    "camera.avi recordings (intentionally excluded)",
+    "GitHub Phase 5 repository URL",
+    "Course YouTube video URL"
+  ],
+  "empty_file_not_used": "calibration/travel_noise_video01.json",
+  "source_note": "Collector differs from generated version only in wording of its KeyboardInterrupt message",
+  "scalar_ci95_coverage": [
+    0,
+    0,
+    0
+  ],
+  "camera": {
+    "K": [
+      [
+        658.9336009086271,
+        0.0,
+        627.2889233522258
+      ],
+      [
+        0.0,
+        657.7077805071565,
+        351.55445250276915
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dist": [
+      0.08968450826623418,
+      -0.08823893157475561,
+      0.001959595126414317,
+      0.017132972738721573,
+      0.0
+    ],
+    "image_size": [
+      1280,
+      720
+    ],
+    "rms_px": 1.1108984481424167
+  }
+}
