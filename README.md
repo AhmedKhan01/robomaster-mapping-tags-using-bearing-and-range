@@ -46,6 +46,3 @@ To replay one trial directly:
 python input/phase5.py input/trials/phase5_trial01/metadata.json input/trials/phase5_trial01/frames.csv --out replay/phase5_trial01
 ```
 
-## Interpretation
-
-The saved maps reproduce from the recorded logs, but this does not establish physical accuracy. The separate boards leave the ToF return surface uncertain, and the additive range correction did not transfer consistently. Frame correlation, geometry assumptions and systematic errors also limit the covariance interpretation. I discuss these limitations in the report.
