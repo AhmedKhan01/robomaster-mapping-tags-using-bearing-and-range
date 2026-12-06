@@ -1,0 +1,61 @@
+{
+  "range_raw_m": 2.497777080062794,
+  "range_bias_m": 0.2582,
+  "sensor_ahead_camera_m": 0.09,
+  "odom_travel_m": 1.1647926993675741,
+  "sigma_r_m": 0.0458,
+  "sigma_s_m": 0.16059936166875027,
+  "sigma_rel_rad": 0.0021462155829055293,
+  "alpha_px": 658.9336009086271,
+  "command_target_m": 1.1647885400313969,
+  "odom_start_xy_m": [
+    7e-05,
+    -4e-05
+  ],
+  "odom_stop_xy_m": [
+    1.13885,
+    0.24475
+  ],
+  "detector": "OpenCV AprilTag 36h11",
+  "u0_px": 627.2889233522258,
+  "marker_center": "intersection of diagonals after undistorting corners",
+  "sample_hz": 10.0,
+  "camera_calibration": {
+    "source_file": "/home/ahmedkhan/SCE672_Phase5_Run/phase5_solution/camera_phase4.npz",
+    "sha256": "407854d4ff5c34ed51487c6708afa23b9b6da2fad5abe8b42f07d878026171ad",
+    "K": [
+      [
+        658.9336009086271,
+        0.0,
+        627.2889233522258
+      ],
+      [
+        0.0,
+        657.7077805071565,
+        351.55445250276915
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dist": [
+      0.08968450826623418,
+      -0.08823893157475561,
+      0.001959595126414317,
+      0.017132972738721573,
+      0.0
+    ],
+    "image_size": [
+      1280,
+      720
+    ],
+    "rms_px": 1.1108984481424167,
+    "method": "undistort original pixel corners, then projective centre in normalized coordinates",
+    "bearing_convention": "atan2(-normalized_x, 1); positive left"
+  },
+  "distortion_corrected": true,
+  "complete": true,
+  "data_label": "ROBOT TRIAL - inspect logs before inclusion"
+}
