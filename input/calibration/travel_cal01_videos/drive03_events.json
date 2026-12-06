@@ -1,0 +1,5 @@
+{
+  "drive_start_monotonic_s": 5440.302064399,
+  "settled_endpoint_monotonic_s": 5454.215842283,
+  "timestamp_note": "Receipt/host monotonic timestamps; not camera hardware acquisition time"
+}

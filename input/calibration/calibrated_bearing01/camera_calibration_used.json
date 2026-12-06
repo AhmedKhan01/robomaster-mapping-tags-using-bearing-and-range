@@ -1,0 +1,35 @@
+{
+  "source_file": "/home/ahmedkhan/SCE672_Phase5_Run/phase5_solution/camera_phase4.npz",
+  "sha256": "407854d4ff5c34ed51487c6708afa23b9b6da2fad5abe8b42f07d878026171ad",
+  "K": [
+    [
+      658.9336009086271,
+      0.0,
+      627.2889233522258
+    ],
+    [
+      0.0,
+      657.7077805071565,
+      351.55445250276915
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist": [
+    0.08968450826623418,
+    -0.08823893157475561,
+    0.001959595126414317,
+    0.017132972738721573,
+    0.0
+  ],
+  "image_size": [
+    1280,
+    720
+  ],
+  "rms_px": 1.1108984481424167,
+  "method": "undistort original pixel corners, then projective centre in normalized coordinates",
+  "bearing_convention": "atan2(-normalized_x, 1); positive left"
+}

@@ -1,0 +1,8 @@
+Offline validation completed 2026-12-05.
+4 mathematical unit tests passed: first worked update, 1/10/100-pass example, finite-difference Jacobians, outlier rejection.
+Worked-example CLI generated results.json, history.csv and map.png.
+Bearing/range/travel calibration CLI checks passed on temporary synthetic inputs.
+Five-input scoring CLI and example-rejection guard passed on temporary inputs.
+All Python files compile.
+Robot acquisition has NOT been hardware tested. The 3 m detector setting requires course-supported configuration.
+No real experimental trials, repository upload or video upload are included.

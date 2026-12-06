@@ -1,0 +1,45 @@
+{
+  "sensor_ahead_camera_m": 0.09,
+  "range_bias_m": 0.1507111111111109,
+  "sigma_r_m": 0.13471111111111134,
+  "camera_distance_span_m": [
+    1.8,
+    2.6
+  ],
+  "positions": [
+    {
+      "camera_tape_m": 1.8,
+      "sensor_expected_m": 1.71,
+      "readings": 75,
+      "mean_raw_m": 1.9269866666666666,
+      "bias_at_position_m": 0.2169866666666667,
+      "min_raw_m": 1.92,
+      "max_raw_m": 1.935,
+      "flicker_sd_m": 0.0035163453591313663
+    },
+    {
+      "camera_tape_m": 2.2,
+      "sensor_expected_m": 2.1100000000000003,
+      "readings": 75,
+      "mean_raw_m": 2.31512,
+      "bias_at_position_m": 0.20511999999999964,
+      "min_raw_m": 2.304,
+      "max_raw_m": 2.325,
+      "flicker_sd_m": 0.00513851382447535
+    },
+    {
+      "camera_tape_m": 2.6,
+      "sensor_expected_m": 2.5100000000000002,
+      "readings": 75,
+      "mean_raw_m": 2.5400266666666664,
+      "bias_at_position_m": 0.030026666666666403,
+      "min_raw_m": 2.526,
+      "max_raw_m": 2.554,
+      "flicker_sd_m": 0.005675869580557295
+    }
+  ],
+  "correction": "camera distance Dr = raw ToF r - range_bias_m + sensor_ahead_camera_m",
+  "uncertainty_rule": "N6: largest absolute residual after additive correction, used as conservative sigma_r",
+  "setup_note": "Separate fixed boards retained at user instruction. Correction is specific to this setup and cannot identify which surface produced the return.",
+  "limitations": "Calibration-fit residuals are not independent validation. Check the return and transfer at a separate taped distance; no tag-to-tag scoring measurements are used."
+}
